@@ -1,0 +1,35 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "label": "health",
+      "in_tokens": 39,
+      "out_tokens": 1,
+      "latency_s": 2.399288708998938
+    },
+    {
+      "label": "agriculture",
+      "in_tokens": 35,
+      "out_tokens": 1,
+      "latency_s": 2.5347248329999275
+    },
+    {
+      "label": "finance",
+      "in_tokens": 37,
+      "out_tokens": 1,
+      "latency_s": 4.4762324999992416
+    },
+    {
+      "label": "education",
+      "in_tokens": 37,
+      "out_tokens": 1,
+      "latency_s": 1.6841888330000074
+    },
+    {
+      "label": "transport",
+      "in_tokens": 37,
+      "out_tokens": 1,
+      "latency_s": 1.8775053750014195
+    }
+  ]
+}

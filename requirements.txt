@@ -1,0 +1,5 @@
+jax>=0.12          # CPU. For one NVIDIA GPU use: jax[cuda12]
+numpy>=2.0
+google-genai>=3.10
+python-dotenv>=1.0
+ipykernel          # runs the notebook in VS Code. For the browser, also: pip install jupyterlab

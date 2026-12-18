@@ -1,0 +1,24 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "name": "label_inbox",
+      "args": {}
+    },
+    {
+      "name": "classify_texts",
+      "args": {
+        "texts": [
+          "nurse shortage at the hospital",
+          "railway to the port reopens"
+        ]
+      }
+    }
+  ],
+  "gemini_calls": 2,
+  "in_tokens": 697,
+  "out_tokens": 141,
+  "tool_seconds": 0.10714354100127821,
+  "total_seconds": 3.6987116250002146,
+  "answer": "The busiest topic in today's inbox is health, with a total of 1,369 documents. This category primarily covers local medical concerns, clinics, doctors, maternal care, and outbreaks of fevers or other illnesses. The remaining inbox volume is well-distributed across education, finance, agriculture, and transport.\n\nHere are the labels for your headlines:\n- 'nurse shortage at the hospital': **health**\n- 'railway to the port reopens': **transport**"
+}
