@@ -137,11 +137,22 @@ you ──task──▶ Gemini ──"label_inbox()"──▶ your laptop: JAX l
 - `agent_cache.json` stores Gemini's side of the last live run. Without a key or wifi,
   Gemini's side replays from it and the tool still runs live.
 
+## Going further
+
+- **[JAX.md](JAX.md):** JAX in one page. What `jit`, `vmap` and `grad` actually do, and
+  15 common pitfalls with fixes. Parts 1–4 are for beginners, parts 5–7 for people who
+  already use JAX.
+- **[exercises.md](exercises.md):** 14 exercises in three levels, from "run it on your
+  machine" to per-example gradients, training five models at once, and serving over HTTP.
+  Solutions included, folded away.
+
 ## Files
 
 ```
 numpy_to_jax_talk.ipynb   the notebook
 README.md                 this file
+JAX.md                    JAX concepts and pitfalls
+exercises.md              exercises to take the talk further
 requirements.txt          dependencies
 .env.example              key template (committed)
 .env                      your key (git-ignored, you create it)
@@ -149,3 +160,4 @@ gemini_cache.json         last live Gemini run (created by section 7)
 agent_cache.json          last live agent run (created by the bonus)
 topic_clf.npz             trained weights (created by section 9, git-ignored)
 ```
+
