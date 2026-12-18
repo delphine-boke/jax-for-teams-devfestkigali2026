@@ -2,6 +2,11 @@
 
 **JAX for teams who cannot rent a cluster.**
 
+**Repo:** [github.com/delphine-boke/jax-for-teams-devfestkigali2026](https://github.com/delphine-boke/jax-for-teams-devfestkigali2026), public from 13 minutes before the talk starts.
+
+(note to self: would change to public since DevFest Kigali 2026).
+
+
 Gemini is a good agent, but it's an expensive specialist. When a team in Kigali or Nairobi
 has to classify documents, rank evidence or label text a few thousand times a day,
 the per-call price and the latency stop making sense. A small model on hardware you
@@ -86,6 +91,9 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 cp .env.example .env        # then paste your Gemini key into .env
+
+git clone https://github.com/delphine-boke/jax-for-teams-devfestkigali2026.git && cd jax-for-teams-devfestkigali2026
+
 ```
 
 Then open the notebook one of two ways:
@@ -149,6 +157,7 @@ you ──task──▶ Gemini ──"label_inbox()"──▶ your laptop: JAX l
   using Gemini?" to Windows support and running the model on a phone. Sources linked.
 - **[Benefits.md](Benefits.md):** why JAX, at beginner, intermediate and expert level,
   with the costs at each level and six papers worth reading.
+- **[Slides] (https://docs.google.com/presentation/d/1dFcXxnSbGoKALC_nG3BSHPdMy5QZ7iPw/edit?usp=sharing&ouid=108553951922769940889&rtpof=true&sd=true)
 
 ## Files
 
@@ -166,3 +175,7 @@ gemini_cache.json         last live Gemini run (created by section 7)
 agent_cache.json          last live agent run (created by the bonus)
 topic_clf.npz             trained weights (created by section 9, git-ignored)
 ```
+
+That's it.!
+
+[delphine nyaboke](https://delphinenyaboke.dev/).
