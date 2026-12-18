@@ -157,7 +157,7 @@ you ──task──▶ Gemini ──"label_inbox()"──▶ your laptop: JAX l
   using Gemini?" to Windows support and running the model on a phone. Sources linked.
 - **[Benefits.md](Benefits.md):** why JAX, at beginner, intermediate and expert level,
   with the costs at each level and six papers worth reading.
-- **[Slides] (https://docs.google.com/presentation/d/1dFcXxnSbGoKALC_nG3BSHPdMy5QZ7iPw/edit?usp=sharing&ouid=108553951922769940889&rtpof=true&sd=true)
+- [Slides](https://docs.google.com/presentation/d/1dFcXxnSbGoKALC_nG3BSHPdMy5QZ7iPw/edit?usp=sharing&ouid=108553951922769940889&rtpof=true&sd=true) can be found there.
 
 ## Files
 
