@@ -145,6 +145,10 @@ you ──task──▶ Gemini ──"label_inbox()"──▶ your laptop: JAX l
 - **[exercises.md](exercises.md):** 14 exercises in three levels, from "run it on your
   machine" to per-example gradients, training five models at once, and serving over HTTP.
   Solutions included, folded away.
+- **[FAQs.md](FAQs.md):** 17 questions people ask after this talk, from "should we stop
+  using Gemini?" to Windows support and running the model on a phone. Sources linked.
+- **[Benefits.md](Benefits.md):** why JAX, at beginner, intermediate and expert level,
+  with the costs at each level and six papers worth reading.
 
 ## Files
 
@@ -153,6 +157,8 @@ numpy_to_jax_talk.ipynb   the notebook
 README.md                 this file
 JAX.md                    JAX concepts and pitfalls
 exercises.md              exercises to take the talk further
+FAQs.md                   questions people ask, with sources
+Benefits.md               why JAX, by experience level, plus papers
 requirements.txt          dependencies
 .env.example              key template (committed)
 .env                      your key (git-ignored, you create it)
@@ -160,4 +166,3 @@ gemini_cache.json         last live Gemini run (created by section 7)
 agent_cache.json          last live agent run (created by the bonus)
 topic_clf.npz             trained weights (created by section 9, git-ignored)
 ```
-
