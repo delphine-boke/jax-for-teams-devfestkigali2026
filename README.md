@@ -2,9 +2,7 @@
 
 **JAX for teams who cannot rent a cluster.**
 
-**Repo:** [github.com/delphine-boke/jax-for-teams-devfestkigali2026](https://github.com/delphine-boke/jax-for-teams-devfestkigali2026), public from 13 minutes before the talk starts.
-
-(note to self: would change to public since DevFest Kigali 2026).
+**Repo:** [github.com/delphine-boke/jax-for-teams-devfestkigali2026](https://github.com/delphine-boke/jax-for-teams-devfestkigali2026),  public since DevFest Kigali 2026.
 
 
 Gemini is a good agent, but it's an expensive specialist. When a team in Kigali or Nairobi
